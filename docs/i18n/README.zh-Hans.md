@@ -63,6 +63,8 @@ ReevesAgents 是一个面向 AI 编码 CLI 的本地工作区。它把 Claude Co
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="一块金框主面板通过细金线连接八块发光的玻璃面板，每块代表运行中的一个工具">
 
+> 想支持我们？赞助合作请联系： **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
+
 ## 快速上手
 
 ```sh
@@ -358,5 +360,8 @@ ssh -L 8080:127.0.0.1:8080 user@host
 - 更新日志：[CHANGELOG.md](../../CHANGELOG.md)
 - 许可证：[Apache-2.0](../../LICENSE)
 
-
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>[Eschatia Labs](https://eschatialabs.com) 项目，作者 [Mert Kaya](https://mertkayacs.com)。
+
+---
+
+<sub>喜欢这个项目？[成为赞助商](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)，让您的公司或产品出现在这里。</sub>

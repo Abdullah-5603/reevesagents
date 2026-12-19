@@ -72,6 +72,8 @@ GitHub Copilot CLI, Cursor CLI, Rovo Dev CLI и CLI других провайд�
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="Ведущая панель в золотой рамке, соединённая тонкими золотыми нитями с восемью светящимися стеклянными панелями, по одной на каждый инструмент запуска">
 
+> Хотите нас поддержать? По вопросам спонсорства: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
+
 ## Быстрый старт
 
 ```sh
@@ -403,5 +405,8 @@ URL.
 - Список изменений: [CHANGELOG.md](../../CHANGELOG.md)
 - Лицензия: [Apache-2.0](../../LICENSE)
 
-
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>Проект [Eschatia Labs](https://eschatialabs.com), автор [Mert Kaya](https://mertkayacs.com).
+
+---
+
+<sub>Нравится проект? [Станьте спонсором](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents), и здесь появится ваша компания или продукт.</sub>

@@ -71,6 +71,8 @@ adjunta.
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="Un panel principal con marco dorado unido por finos hilos de oro a ocho paneles de cristal iluminados, uno por cada herramienta del run">
 
+> ¿Quieres apoyarnos? Para patrocinios: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
+
 ## Inicio rápido
 
 ```sh
@@ -403,5 +405,8 @@ repositorio.
 - Registro de cambios: [CHANGELOG.md](../../CHANGELOG.md)
 - Licencia: [Apache-2.0](../../LICENSE)
 
-
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>Un proyecto de [Eschatia Labs](https://eschatialabs.com) creado por [Mert Kaya](https://mertkayacs.com).
+
+---
+
+<sub>¿Te gusta este proyecto? [Hazte patrocinador](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents) y muestra aquí tu empresa o producto.</sub>

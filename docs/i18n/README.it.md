@@ -71,6 +71,8 @@ file JSON sotto `~/.reeves` e resta attivo solo mentre lo usi tu o una CLI colle
 
 <img src="https://raw.githubusercontent.com/EschatiaLabs/reevesagents/master/docs/assets/reevesagents-hero.webp" width="720" alt="Un pannello guida con cornice dorata collegato da sottili fili d'oro a otto pannelli di vetro illuminati, uno per ogni strumento del run">
 
+> Vuoi sostenerci? Per sponsorizzazioni: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents)**
+
 ## Avvio rapido
 
 ```sh
@@ -398,5 +400,8 @@ pnpm, TypeScript, tsup, Vitest ed ESLint dal repository.
 - Changelog: [CHANGELOG.md](../../CHANGELOG.md)
 - Licenza: [Apache-2.0](../../LICENSE)
 
-
 <a href="https://eschatialabs.com"><picture><source media="(prefers-color-scheme: dark) and (min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46-dark@2x.png"><source media="(prefers-color-scheme: dark)" srcset="https://eschatialabs.com/brand/lockup-46-dark@1x.png"><source media="(min-resolution: 2dppx)" srcset="https://eschatialabs.com/brand/lockup-46@2x.png"><img src="https://eschatialabs.com/brand/lockup-46@1x.png" width="124" height="46" alt="Eschatia Labs"></picture></a><br>Un progetto [Eschatia Labs](https://eschatialabs.com) di [Mert Kaya](https://mertkayacs.com).
+
+---
+
+<sub>Ti piace questo progetto? [Diventa sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20ReevesAgents) e mostra qui la tua azienda o il tuo prodotto.</sub>
