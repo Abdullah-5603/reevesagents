@@ -54,6 +54,8 @@ export const tr = {
     'common.ready': 'Hazır',
     'common.settings': 'Ayarlar',
     'common.stop': 'Durdur',
+    'errorBoundary.quitHint': 'çıkmak için Ctrl-C\'ye bas',
+    'errorBoundary.title': 'HATA',
     'flow.attention.escalated': 'tur hakkı bitti',
     'flow.attention.review_timeout': 'inceleme zaman aşımı',
     'flow.attention.plan_waiting': 'plan: brif bekliyor',
