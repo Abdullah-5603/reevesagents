@@ -181,7 +181,7 @@ export function Run() {
         statusContext="Run not found"
       >
         <Box flexDirection="column">
-          <Text color={colors.text.dim}>Run not found.</Text>
+          <Text color={colors.text.dim}>{t('run.notFound')}</Text>
           <Box marginTop={1}>
             <Row
               selected={selectedIdx === 0}
