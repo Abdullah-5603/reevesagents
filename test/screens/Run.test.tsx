@@ -11,6 +11,12 @@ import { loadConfig, saveConfig } from '../../src/core/config.js'
 import { translate } from '../../src/i18n/catalog.js'
 import { LANGUAGE_OPTIONS } from '../../src/i18n/languages.js'
 
+const originalPlatform = process.platform
+
+function setPlatform(value: typeof originalPlatform): void {
+  Object.defineProperty(process, 'platform', { value, configurable: true })
+}
+
 const waitForInput = () => new Promise(resolve => setTimeout(resolve, 75))
 
 vi.mock('../../src/core/runs.js', async () => {
@@ -106,6 +112,7 @@ describe('Run hub screen', () => {
 
   afterEach(() => {
     delete process.env.REEVES_RUN_ID
+    setPlatform(originalPlatform)
   })
 
   it('renders breadcrumb with run name', () => {
@@ -151,6 +158,7 @@ describe('Run hub screen', () => {
   })
 
   it('includes primary action rows', () => {
+    setPlatform('linux')
     const { lastFrame, unmount } = render(
       <Router initialScreen="Run" />
     )
@@ -160,6 +168,19 @@ describe('Run hub screen', () => {
     expect(frame).toContain('Output')
     expect(frame).toContain('Switch to tmux tabs')
     expect(frame).toContain('Add Agent')
+    unmount()
+  })
+
+  it('names winmux in the open action on native Windows', () => {
+    setPlatform('win32')
+    const { lastFrame, unmount } = render(
+      <Router initialScreen="Run" />
+    )
+    const frame = lastFrame() ?? ''
+
+    expect(frame).toContain('Switch to winmux tabs')
+    expect(frame).toContain('switch to winmux tabs for this run')
+    expect(frame).not.toContain('to tmux')
     unmount()
   })
 
