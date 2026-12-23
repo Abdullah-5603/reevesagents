@@ -26,12 +26,17 @@ export function registerDeleteRun(program: Command): void {
     .command('delete-run <run-id>')
     .description('delete an ended run')
     .option('-y, --yes', 'confirm delete')
+    .option('--json', 'output JSON')
     .action((id, opts) => {
       try {
         requireDestructiveConfirmation(opts, 'delete run')
         const run = resolveStoredRun(id)
         if (run.status !== 'ended' && run.ended_at === null) throw new Error('Stop run before deleting it')
-        archiveAndRemoveRun(run.id, 'ended')
+        const record = archiveAndRemoveRun(run.id, 'ended')
+        if (opts.json) {
+          console.log(JSON.stringify(record, null, 2))
+          return
+        }
         console.log(`deleted ${run.id.slice(0, 8)}  ${run.name}`)
       } catch (err) {
         console.error(err instanceof Error ? err.message : String(err))
@@ -76,6 +81,7 @@ export function registerDeleteHistory(program: Command): void {
     .command('delete-history <id>')
     .description('delete one run history record')
     .option('-y, --yes', 'confirm delete')
+    .option('--json', 'output JSON')
     .action((id, opts) => {
       try {
         requireDestructiveConfirmation(opts, 'delete history record')
@@ -92,6 +98,10 @@ export function registerDeleteHistory(program: Command): void {
         }
         if (!target) throw new Error(`history record not found: ${id}`)
         deleteRunHistory(target.id)
+        if (opts.json) {
+          console.log(JSON.stringify(target, null, 2))
+          return
+        }
         console.log(`deleted history ${target.id.slice(0, 8)}`)
       } catch (err) {
         console.error(err instanceof Error ? err.message : String(err))
